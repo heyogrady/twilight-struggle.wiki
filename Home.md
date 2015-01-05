@@ -3,14 +3,14 @@ twilight-struggle
 
 ### Tracking
 #### Action round
-1. 1
-2. 2
-3. 3
-4. 4
-5. 5
-6. 6
-7. 7
-8. 8
+- 1
+- 2
+- 3
+- 4
+- 5
+- 6
+- 7
+- 8
 
 #### Turn record
 1. Early War
@@ -40,6 +40,8 @@ twilight-struggle
 - 5
 
 #### Victory Points
+- Difference of 20 wins
+
 #### Space Race
 1. Start
 2. Earth Satellite
