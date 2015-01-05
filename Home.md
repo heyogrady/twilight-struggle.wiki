@@ -1,17 +1,7 @@
 twilight-struggle
 =================
 
-### Tracking
-#### Action round
-- 1
-- 2
-- 3
-- 4
-- 5
-- 6
-- 7
-- 8
-
+### States/Tracking
 #### Turn record
 1. Early War
 2. Early War
@@ -23,6 +13,27 @@ twilight-struggle
 8. Late War
 9. Late War
 10. Late War
+
+#### Sequence of Play
+1. Increase DEFCON Status
+2. Deal Cards
+3. Headline Phase
+4. Action Rounds
+5. Check Military Operations Status
+6. Reveal Held Card
+7. Flip the China Card
+8. Advance Turn Marker
+9. Final Scoring (after Turn 10 only)
+
+#### Action round
+- 1
+- 2
+- 3
+- 4
+- 5
+- 6
+- 7
+- 8
 
 #### DEFCON Status
 - 5 - Peace (No restrictions)
@@ -52,17 +63,6 @@ twilight-struggle
 7. Eagle/Bear has Landed
 8. Space Shuttle
 9. Space Station
-
-#### Sequence of Play
-1. Increase DEFCON Status
-2. Deal Cards
-3. Headline Phase
-4. Action Rounds
-5. Check Military Operations Status
-6. Reveal Held Card
-7. Flip the China Card
-8. Advance Turn Marker
-9. Final Scoring (after Turn 10 only)
 
 ## Objects
 - Regions
