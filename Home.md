@@ -9,13 +9,45 @@ twilight-struggle
 - Games
 - Players
 
-### Track
-- Action round
-- Turn record
-- DEFCON Status
-- Required Military Operations
-- Victory Points
-- Space Race
+### Tracking
+#### Action round
+
+#### Turn record
+1. Early War
+2. Early War
+3. Early War
+4. Mid War
+5. Mid War
+6. Mid War
+7. Mid War
+8. Late War
+9. Late War
+10. Late War
+
+#### DEFCON Status
+#### Required Military Operations
+#### Victory Points
+#### Space Race
+1. Start
+2. Earth Satellite
+3. Animal in Space
+4. Man in Space
+5. Man in Earth Orbit
+6. Lunar Orbit
+7. Eagle/Bear has Landed
+8. Space Shuttle
+9. Space Station
+
+#### Sequence of Play
+1. Increase DEFCON Status
+2. Deal Cards
+3. Headline Phase
+4. Action Rounds
+5. Check Military Operations Status
+6. Reveal Held Card
+7. Flip the China Card
+8. Advance Turn Marker
+9. Final Scoring (after Turn 10 only)
 
 #### Country
 - Name
