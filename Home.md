@@ -25,19 +25,19 @@ twilight-struggle
 10. Late War
 
 #### DEFCON Status
-5. Peace (No restrictions)
-4. No coup or realignment attempts in Europe
-3. No coup or realignment attempts in Europe or Asia
-2. No coup or realignment attempts in Europe or Asia or Middle East
-1. Global Thermonuclear War
+- 5 - Peace (No restrictions)
+- 4 - No coup or realignment attempts in Europe
+- 3 - No coup or realignment attempts in Europe or Asia
+- 2 - No coup or realignment attempts in Europe or Asia or Middle East
+- 1 - Global Thermonuclear War
 
 #### Required Military Operations
-0.
-1.
-2.
-3.
-4.
-5.
+- 0
+- 1
+- 2
+- 3
+- 4
+- 5
 
 #### Victory Points
 #### Space Race
